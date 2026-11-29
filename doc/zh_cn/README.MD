@@ -16,6 +16,7 @@
 - **多语言 LSP** — C / C++ (clangd)、Rust、Go、Bash、Python、Java、Zig、PowerShell，位于 `lua/opts/lspc/`
 - **补全体系** — nvim-cmp + LuaSnip + buffer/path/LSP 源
 - **13 个配色主题** — 亮色与暗色，一行切换
+- **浮动圆角状态条** — 自绘圆角浮动条（`lua/mods/`），替代默认状态栏（设 `style.enable = false` 可保留原生状态栏）
 - **按住显示诊断** — 松开按键即关闭，按平台适配
 - **变更日志规范** — 每日日志存于 `log/`，可通过 `flock.sh` 锁定
 

@@ -15,3 +15,8 @@
 - Update agent/README.MD module chain and agent/CODE_CONVENTIONS.MD require chain to include mods
 - Complete dirf_struct.txt root tree (doc/, log/fix/, hty/, backup/)
 - Create run/share_panel/change.txt change bulletin for agents (workspace, untracked)
+
+[2026-11-29-14-46-55]
+- Add style.enable switch to lua/mods/statusbar.lua: disabling keeps the native statusline
+- Suppress laststatus/ruler only while the rounded bar is shown, restore native values otherwise (tiny-terminal fallback)
+- README.MD + doc/zh_cn/README.MD: document disable fallback; zh gains the missing status bar feature bullet
