@@ -12,6 +12,7 @@
 # DIRECTORIES: NORMAL
 build/
 pkg/
+tmp/
 
 # DIRECTORIES: TRACK STRUCTURE ONLY
 bin/*
