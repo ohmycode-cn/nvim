@@ -71,9 +71,9 @@ Start `nvim` — lazy.nvim bootstraps itself and installs the plugin set on firs
 │   ├── CODE_CONVENTIONS.MD   # Module layout & code style
 │   └── QUICK_ADD.MD          # Recipes: LSP / theme / keymap / plugin
 ├── log/                      # Daily change logs (locked after write)
+│   └── fix/                  # Fix logs (e.g. log/fix/android/)
 ├── hty/                      # Historical snapshots
 │   └── dirfs/                # Directory structure dumps (dated)
-├── fix/                      # Fix logs (e.g. fix/android/)
 ├── run/                      # Agent workspace (dir tracked, contents ignored)
 └── lua/
     ├── core/

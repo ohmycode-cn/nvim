@@ -70,9 +70,9 @@ git clone https://github.com/ohmycode-cn/nvim $LOCALAPPDATA\nvim
 │   ├── CODE_CONVENTIONS.MD   # 模块布局与代码风格
 │   └── QUICK_ADD.MD          # 配方：LSP / 主题 / 快捷键 / 插件
 ├── log/                      # 每日变更日志（写入后锁定）
+│   └── fix/                  # 修复日志（如 log/fix/android/）
 ├── hty/                      # 历史快照
 │   └── dirfs/                # 目录结构转储（按日期）
-├── fix/                      # 修复日志（如 fix/android/）
 ├── run/                      # Agent 工作区（目录追踪，内容不追踪）
 └── lua/
     ├── core/

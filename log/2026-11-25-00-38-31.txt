@@ -6,3 +6,7 @@
 
 [2026-11-25-21-56-00]
 - Ignore tmp/ directory in .gitignore
+
+[2026-11-29-14-08-59]
+- Move fix/android/ to log/fix/android/ (fix logs now under log/)
+- Update directory tree in README.MD and doc/zh_cn/README.MD
