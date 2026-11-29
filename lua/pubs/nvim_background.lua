@@ -7,7 +7,7 @@
 -- require("pubs.theme.gray-white")
 
 -- Disable custom background so the terminal background shows through.
-for _, group in ipairs({ "Normal", "NormalNC", "NormalSB", "NormalFloat", "SignColumn", "EndOfBuffer", "FoldColumn" }) do
+for _, group in ipairs({ "Normal", "NormalNC", "NormalSB", "NormalFloat", "FloatBorder", "SignColumn", "EndOfBuffer", "FoldColumn" }) do
   local hl = vim.api.nvim_get_hl(0, { name = group, link = false })
   hl.bg = nil
   vim.api.nvim_set_hl(0, group, hl)

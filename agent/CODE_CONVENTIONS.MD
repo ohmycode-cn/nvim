@@ -7,11 +7,14 @@ Coding style and module patterns for this Neovim configuration.
 ```
 lua/
 ├── core/          # Editor core: options, keymaps
+├── mods/          # Editor component style settings only
 ├── opts/          # Plugin + LSP config
 │   └── lspc/      # Per-language LSP configs
 └── pubs/          # UI: background, themes
     └── theme/     # Color themes
 ```
+
+**Rule:** `lua/mods/` contains only Neovim editor component style settings.
 
 ## Require Chain
 

@@ -1,0 +1,5 @@
+[2026-11-29-13-43-07]
+- Add floating rounded status bar (lua/mods/statusbar.lua) replacing the default rectangular statusline
+- Wire mods api_interface loader into init.lua
+- Strip FloatBorder background in pubs/nvim_background.lua to match transparent theme
+- Sync dirf_struct.txt, README.MD, agent/CODE_CONVENTIONS.MD for lua/mods/

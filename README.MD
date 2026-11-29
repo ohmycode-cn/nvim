@@ -16,6 +16,7 @@ Platform-specific tweaks (e.g. diagnostics keymaps) are pre-adapted — see [Usa
 - **Per-language LSP** — C / C++ (clangd), Rust, Go, Bash, Python, Java, Zig, PowerShell in `lua/opts/lspc/`
 - **Completion stack** — nvim-cmp + LuaSnip + buffer/path/LSP sources
 - **13 color themes** — light & dark, switchable in one line
+- **Floating rounded status bar** — self-drawn rounded-corner bar in `lua/mods/`, replaces the default statusline
 - **Hold-to-show diagnostics** — release the key to close, adapted per platform
 - **Change log discipline** — daily logs in `log/`, lockable via `flock.sh`
 
@@ -79,6 +80,9 @@ Start `nvim` — lazy.nvim bootstraps itself and installs the plugin set on firs
     │   ├── api_interface.lua # Core module loader
     │   ├── basic.lua         # Basic editor options
     │   └── keyboard.lua      # Key mappings
+    ├── mods/
+    │   ├── api_interface.lua # Mods module loader
+    │   └── statusbar.lua     # Floating rounded status bar
     ├── opts/
     │   ├── api_interface.lua # Opts module loader
     │   ├── setup.lua         # lazy.nvim bootstrap & plugin declarations

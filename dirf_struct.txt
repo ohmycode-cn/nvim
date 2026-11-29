@@ -19,6 +19,9 @@ nvim/
 		  |      |__api_interface.lua
 		  |      |__basic.lua
 		  |      |__keyboard.lua
+	      |__mods/
+		  |      |__api_interface.lua
+		  |      |__statusbar.lua
 	      |__opts/
 		  |      |__api_interface.lua
 		  |      |__lspc/
