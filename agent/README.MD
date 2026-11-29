@@ -27,6 +27,7 @@ Read these documents **before** making any changes.
 - 13 color themes in `lua/pubs/theme/` (match `~/.termux/tbk/`)
 - 10 per-language LSP configs in `lua/opts/lspc/`
 - Daily consolidated logs in `log/` (locked after write)
+- Agent workspace `run/` (dir tracked via `run/.gitkeep`, contents ignored)
 
 ## Git Author Identity
 
@@ -45,5 +46,6 @@ Do NOT hardcode or guess the email. See `COMMIT_RULES.MD` Git Identity.
 - **`log/` IS tracked in git** — never gitignore it
 - **Every commit = log event** — write log, lock files, get permission, then push
 - **`pkg/` is ignored** — contains a nested git repo (jdtls-termux)
+- **`run/` contents are ignored** — agent workspace, only `run/.gitkeep` is tracked
 - **`author.submit.ini` is ignored** — the submit credential, not tracked
 - **Git identity comes from `author.submit.ini`** — never hardcode it

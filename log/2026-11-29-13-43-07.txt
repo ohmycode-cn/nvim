@@ -3,3 +3,9 @@
 - Wire mods api_interface loader into init.lua
 - Strip FloatBorder background in pubs/nvim_background.lua to match transparent theme
 - Sync dirf_struct.txt, README.MD, agent/CODE_CONVENTIONS.MD for lua/mods/
+
+[2026-11-29-14-00-34]
+- Remove tbk/ directory (theme sources already inside the backup tar)
+- Add run/ agent workspace: track structure only via run/.gitkeep, ignore contents
+- Document run/ workspace in agent/WORKFLOW.MD and agent/README.MD
+- Sync README.MD, doc/zh_cn/README.MD, dirf_struct.txt for tbk/ removal and run/

@@ -35,6 +35,7 @@ End-to-end process for any task in this repository.
 | Dir structure ref | `dirf_struct.txt` |
 | Change logs | `log/` |
 | Log lock helper | `flock.sh` |
+| Agent workspace | `run/` (dir tracked, contents ignored) |
 
 ## Step 3: Make Changes
 
@@ -89,6 +90,12 @@ Push only after explicit approval:
 ```bash
 git push
 ```
+
+## Agent Workspace (`run/`)
+
+- `run/` is the agent's workspace for task working files (notes, drafts, scratch output).
+- The directory is tracked via `run/.gitkeep`; all other contents are gitignored.
+- Never stage files from `run/` — workspace contents never enter commits.
 
 ## Daily Log Consolidation
 

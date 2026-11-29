@@ -62,3 +62,4 @@ nvim/
         |      |__COMMIT_RULES.MD
         |      |__CODE_CONVENTIONS.MD
         |      |__QUICK_ADD.MD
+    |__run/
