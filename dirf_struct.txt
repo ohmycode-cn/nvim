@@ -56,10 +56,17 @@ nvim/
 		  |      |      |__nord.lua
 		  |      |      |__synthwave.lua
 		  |      |      |__tokyo-night.lua
+    |__doc/
+        |      |__dependencies.ini
+        |      |__zh_cn/
     |__agent/
         |      |__README.MD
         |      |__WORKFLOW.MD
         |      |__COMMIT_RULES.MD
         |      |__CODE_CONVENTIONS.MD
         |      |__QUICK_ADD.MD
+    |__log/
+        |      |__fix/
+    |__hty/
+    |__backup/
     |__run/

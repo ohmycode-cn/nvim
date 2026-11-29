@@ -9,3 +9,9 @@
 - Add run/ agent workspace: track structure only via run/.gitkeep, ignore contents
 - Document run/ workspace in agent/WORKFLOW.MD and agent/README.MD
 - Sync README.MD, doc/zh_cn/README.MD, dirf_struct.txt for tbk/ removal and run/
+
+[2026-11-29-14-16-38]
+- Fix doc/project inconsistencies: add backup/ and doc/zh_cn/ to README trees, add lua/mods/ to zh README tree
+- Update agent/README.MD module chain and agent/CODE_CONVENTIONS.MD require chain to include mods
+- Complete dirf_struct.txt root tree (doc/, log/fix/, hty/, backup/)
+- Create run/share_panel/change.txt change bulletin for agents (workspace, untracked)

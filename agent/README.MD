@@ -23,7 +23,7 @@ Read these documents **before** making any changes.
 
 - Neovim config for **Termux / Linux / Windows**
 - Plugin manager: **lazy.nvim** (10 plugins)
-- Module chain: `init.lua` -> `core/opts/pubs` api_interface -> modules
+- Module chain: `init.lua` -> `core/opts/pubs/mods` api_interface -> modules
 - 13 color themes in `lua/pubs/theme/` (match `~/.termux/tbk/`)
 - 10 per-language LSP configs in `lua/opts/lspc/`
 - Daily consolidated logs in `log/` (locked after write)

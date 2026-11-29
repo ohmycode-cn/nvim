@@ -63,7 +63,10 @@ Start `nvim` — lazy.nvim bootstraps itself and installs the plugin set on firs
 ├── author.storehouse.ini     # Author identity archive (tracked)
 ├── author.submit.ini         # Author submit credential (gitignored)
 ├── doc/
-│   └── dependencies.ini      # Full dependency audit (system / plugin / LSP)
+│   ├── dependencies.ini      # Full dependency audit (system / plugin / LSP)
+│   └── zh_cn/                # Chinese translations
+│       ├── README.MD
+│       └── ACKNOWLEDGMENTS.MD
 ├── agent/                    # AI agent workflow docs
 │   ├── README.MD             # Agent doc index
 │   ├── WORKFLOW.MD           # Task execution flow
@@ -74,6 +77,8 @@ Start `nvim` — lazy.nvim bootstraps itself and installs the plugin set on firs
 │   └── fix/                  # Fix logs (e.g. log/fix/android/)
 ├── hty/                      # Historical snapshots
 │   └── dirfs/                # Directory structure dumps (dated)
+├── backup/                   # Termux backups (dir archives)
+│   └── android/              # Android Termux dir tar archives
 ├── run/                      # Agent workspace (dir tracked, contents ignored)
 └── lua/
     ├── core/

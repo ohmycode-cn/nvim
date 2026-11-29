@@ -62,7 +62,10 @@ git clone https://github.com/ohmycode-cn/nvim $LOCALAPPDATA\nvim
 ├── author.storehouse.ini     # 作者身份存档（追踪）
 ├── author.submit.ini         # 作者提交凭据（gitignore）
 ├── doc/
-│   └── dependencies.ini      # 完整依赖审计（系统 / 插件 / LSP）
+│   ├── dependencies.ini      # 完整依赖审计（系统 / 插件 / LSP）
+│   └── zh_cn/                # 中文翻译
+│       ├── README.MD
+│       └── ACKNOWLEDGMENTS.MD
 ├── agent/                    # AI 智能体工作流文档
 │   ├── README.MD             # 智能体文档索引
 │   ├── WORKFLOW.MD           # 任务执行流程
@@ -73,12 +76,17 @@ git clone https://github.com/ohmycode-cn/nvim $LOCALAPPDATA\nvim
 │   └── fix/                  # 修复日志（如 log/fix/android/）
 ├── hty/                      # 历史快照
 │   └── dirfs/                # 目录结构转储（按日期）
+├── backup/                   # Termux 备份（目录归档）
+│   └── android/              # Android Termux 目录 tar 归档
 ├── run/                      # Agent 工作区（目录追踪，内容不追踪）
 └── lua/
     ├── core/
     │   ├── api_interface.lua # 核心模块加载器
     │   ├── basic.lua         # 基础编辑器选项
     │   └── keyboard.lua      # 键位映射
+    ├── mods/
+    │   ├── api_interface.lua # Mods 模块加载器
+    │   └── statusbar.lua     # 浮动圆角状态条
     ├── opts/
     │   ├── api_interface.lua # 选项模块加载器
     │   ├── setup.lua         # lazy.nvim 引导与插件声明
